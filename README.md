@@ -287,4 +287,4 @@ and, for the proposed draft declaration format,
 
 ## License
 
-MIT. See [`LICENSE`](LICENSE).
+MIT. See [`LICENSE`](LICENSE)..
